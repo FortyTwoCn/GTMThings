@@ -1,0 +1,18 @@
+{
+  "gtmthings": {
+    "filename": "gtmthings-1.6.0-clientfix.20261012.jar",
+    "sha256": "dd0ac828c742ebe8b78693c5ecad574db688799a00ac955e2f80bfd009e302f1"
+  },
+  "gtlcore": {
+    "filename": "gtlcore-1.21.1-1.2.3.2-fix4.jar",
+    "sha256": "e5043369e92b5a1fcd9c6c4ccbb666bec13d9a827d36e589e03475279147ced8"
+  },
+  "gtladditions": {
+    "filename": "gtladditions-1.21.1-3.2.8Custom-fix3.jar",
+    "sha256": "91c85e9ffcd434ba59268ee5a6050a0e0cfcd81447697fd7fccf41f6b63070b1"
+  },
+  "wildcard_pattern": {
+    "filename": "wildcard-pattern-neoforge-0.1.2-gtl.1.jar",
+    "sha256": "c3b8f8d87d7bcaa52a88af27a0797997ccb9ce3019a8f9f850e880276c01202d"
+  }
+}
